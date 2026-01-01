@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.enex
+output/
+test-output/
+examples/
+*.log
+.DS_Store
+.env
